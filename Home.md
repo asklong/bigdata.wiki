@@ -6,4 +6,4 @@ Welcome to the big data wiki!
 * [Intime](https://github.com/asklong/bigdata/wiki/InTime)
 
 # ML
-* [K-means]()
+* [K-means](https://github.com/asklong/bigdata/wiki/K-means)
