@@ -1,2 +1,2 @@
 Welcome to the big data wiki!
-* * *  [GitHub](https://github.com/)
+* [GitHub](https://github.com/)
