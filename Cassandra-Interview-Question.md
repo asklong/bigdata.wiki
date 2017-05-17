@@ -1,5 +1,6 @@
 1 what is consistency?  
-Consistency refers to the up-to-date and synchronized data rows on all their replicas.  一致性指一行数据的所有replica是否最新和同步。 
+Consistency refers to the up-to-date and synchronized data rows on all their replicas.  
+一致性指一行数据的所有replica是否最新和同步。 
 
 2 How does Cassandra write?  
 
