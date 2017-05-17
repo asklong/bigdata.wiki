@@ -1,2 +1,2 @@
 Welcome to the big data wiki!
-* [Cassandra](https://github.com/asklong/bigdata/wiki/Cassandra-Interview-Question)
+* [Cassandra Interview Question](https://github.com/asklong/bigdata/wiki/Cassandra-Interview-Question)
