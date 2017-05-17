@@ -18,4 +18,6 @@ we get the high possibility items from Ali.
 items from intime, we get the same item user data from Ali.
 both by the cf.  
 then do the recommendation.  
+when a user buys an item, we get the other items from the calculation.  
+remove the items the already bought by the user.
 CN201410736666.3
