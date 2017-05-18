@@ -19,28 +19,35 @@
 * A tuple is a named list of values, where each value can be any type. 
 * Tuples are dynamically typed — the types of the fields do not need to be declared. 
 * Storm needs to know how to serialize all the values in a tuple. By default, Storm knows how to serialize the primitive types, strings, and byte arrays. 
-* If you want to use another type, you’ll need to implement and register a serializer for that type.    
-public class DataBean implements Serializable {
-    private static final long serialVersionUID = 1L;
+* If you want to use another type, you’ll need to implement and **register** a **serializer**for that type.    
+> public class DataBean implements Serializable {
 
-    // add more properties as necessary
-    int id;
-    String word;
+>     private static final long serialVersionUID = 1L;
 
-    public DataBean(int id, String word) {
-        setId(id);
-        setWord(word);
-    }
-    public int getId() {
-        return id;
-    }
-    public void setId(int id) {
-        this.id = id;
-    }
-    public String getWord() {
-        return word;
-    }
-    public void setWord(String word) {
-        this.word = word;
-    }
-}
+>     // add more properties as necessary
+>     int id;
+>     String word;
+
+>     public DataBean(int id, String word) {
+>         setId(id);
+>         setWord(word);
+>     }
+>     public int getId() {
+>         return id;
+>     }
+>     public void setId(int id) {
+>         this.id = id;
+>     }
+>     public String getWord() {
+>         return word;
+>     }
+>     public void setWord(String word) {
+>         this.word = word;
+>     }
+> }
+
+> Config stormConfig = new Config();  
+> stormConfig.registerSerialization(DataBean.class);  
+> // more stuff  
+> StormSubmitter.submitTopology("MyTopologyName", stormConfig, builder.createTopology());
+[how to use tuple](http://stackoverflow.com/questions/32053795/how-to-use-apache-storm-tuple)
