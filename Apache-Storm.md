@@ -51,3 +51,5 @@
 > // more stuff  
 > StormSubmitter.submitTopology("MyTopologyName", stormConfig, builder.createTopology());
 [how to use tuple](http://stackoverflow.com/questions/32053795/how-to-use-apache-storm-tuple)
+### 2. What is the use of Zookeeper in Storm?
+* Storm uses Zookeeper for coordinating the cluster.
