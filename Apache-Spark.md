@@ -36,7 +36,12 @@ The driver also delivers the RDD graphs to Master, where the standalone cluster 
     MLlib (Machine Learning Algorithms).  
     SparkR to promote R Programming in Spark engine.   
 15. Define Spark Streaming.  
-Spark supports stream processing – allowing stream processing of **live data streams**. The data from different sources like Flume, HDFS is streamed and finally processed to file systems, live dashboards and databases. It is similar to batch processing as the **input data is divided into streams** like batches.
-
+Spark supports stream processing – allowing stream processing of **live data streams**. The data from different sources like Flume, HDFS is streamed and finally processed to file systems, live dashboards and databases. It is similar to batch processing as the **input data is divided into streams** like batches.  
+16. What is GraphX?  
+Spark uses GraphX for **graph processing** to build and transform interactive graphs.    
+17. What does MLlib do?  
+MLlib is scalable **machine learning library** provided by Spark. It aims at making machine learning easy and scalable with common learning algorithms and use cases like clustering, regression filtering, dimensional reduction, and alike.  
+18. What is Spark SQL?  
+SQL Spark, better known as Shark is a novel module introduced in Spark to work with structured data and perform structured data processing. Through this module, Spark **executes relational SQL queries** on the data. The core of the component supports an altogether different RDD called SchemaRDD, composed of rows objects and schema objects defining data type of each column in the row. It is similar to a table in relational database.  
 
 
