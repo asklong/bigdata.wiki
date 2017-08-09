@@ -15,3 +15,4 @@ Welcome to the big data wiki!
 # ML
 * [K-means](https://github.com/asklong/bigdata/wiki/K-means)
 * [CF]()
+* [GBDT]()
