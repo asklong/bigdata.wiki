@@ -16,3 +16,4 @@ Welcome to the big data wiki!
 * [K-means](https://github.com/asklong/bigdata/wiki/K-means)
 * [CF]()
 * [GBDT](https://github.com/asklong/bigdata/wiki/GBDT)
+* [overfitting underfitting](https://github.com/asklong/bigdata/wiki/overfitting-underfitting)
