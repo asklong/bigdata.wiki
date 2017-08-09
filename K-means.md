@@ -1,4 +1,4 @@
-1. [Canopy and K-means] (https://www.codeboy.me/2014/11/02/datamine-canopy/)
+1. [Canopy and K-means](https://www.codeboy.me/2014/11/02/datamine-canopy/)
 
 1. process for k-means  
 This suggests the following procedure for finding the k means:
