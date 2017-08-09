@@ -17,3 +17,4 @@ Welcome to the big data wiki!
 * [CF]()
 * [GBDT](https://github.com/asklong/bigdata/wiki/GBDT)
 * [overfitting underfitting](https://github.com/asklong/bigdata/wiki/overfitting-underfitting)
+* [Test Data, Validation Data, Test Data 2](https://github.com/asklong/bigdata/wiki/Test-Data,-Validation-Data,-Test-Data)
