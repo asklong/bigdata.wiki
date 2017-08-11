@@ -1,0 +1,1 @@
+* [python lr](http://www.jianshu.com/p/e919d31a5e0d)
