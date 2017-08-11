@@ -15,6 +15,7 @@ Welcome to the big data wiki!
 # ML
 * [K-means](https://github.com/asklong/bigdata/wiki/K-means)
 * [CF]()
+* [LR]()
 * [GBDT](https://github.com/asklong/bigdata/wiki/GBDT)
 * [overfitting underfitting](https://github.com/asklong/bigdata/wiki/overfitting-underfitting)
 * [Test Data, Validation Data, Test Data](https://github.com/asklong/bigdata/wiki/Test-Data,-Validation-Data,-Test-Data)
