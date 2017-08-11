@@ -18,4 +18,5 @@ Welcome to the big data wiki!
 * [LR]()
 * [GBDT](https://github.com/asklong/bigdata/wiki/GBDT)
 * [overfitting underfitting](https://github.com/asklong/bigdata/wiki/overfitting-underfitting)
+* [gradient descent](http://blog.csdn.net/lilyth_lilyth/article/details/8973972)
 * [Test Data, Validation Data, Test Data](https://github.com/asklong/bigdata/wiki/Test-Data,-Validation-Data,-Test-Data)
